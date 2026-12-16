@@ -1,0 +1,174 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: #e6e6e6;
+    padding: 15px;
+}
+
+nav {
+    background-color: darkred;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+h2 {
+    color: darkred;
+}
+
+.movie-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.movie {
+    background-color: #eeeeee;
+    padding: 15px;
+    width: 250px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+.movie img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.movie:hover {
+    background-color: #ffe6e6;
+}
+
+button {
+    background-color: darkred;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: maroon;
+}
+
+iframe {
+    border: 1px solid gray;
+}
+
+/* CSS GRID */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background-color: #eeeeee;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid gray;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* THREE COLUMN */
+.three-column {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 15px;
+}
+
+.three-column div {
+    background-color: #eeeeee;
+    padding: 20px;
+    text-align: center;
+}
+
+/* DASHBOARD */
+.dashboard {
+    display: grid;
+    grid-template-columns: 200px 1fr 200px;
+    grid-template-areas: "sidebar main right";
+    gap: 15px;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: #eeeeee;
+    padding: 15px;
+}
+
+.main-content {
+    grid-area: main;
+    background-color: #eeeeee;
+    padding: 15px;
+}
+
+.right-panel {
+    grid-area: right;
+    background-color: #eeeeee;
+    padding: 15px;
+}
+
+i {
+    color: darkred;
+    font-size: 25px;
+    margin: 10px;
+}
+
+footer {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .three-column {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+        "main"
+        "sidebar"
+        "right";
+    }
+
+    .movie {
+        width: 100%;
+    }
+}

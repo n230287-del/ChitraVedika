@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chitravedika</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+    rel="stylesheet">
+
+    <!-- Internal CSS -->
+    <style>
+        h1 {
+            color: darkred;
+            text-align: center;
+        }
+    </style>
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>CHITRAVEDIKA</h1>
+    <p style="text-align:center;">Your World of Movies</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#movies">Movies</a>
+    <a href="#trailers">Trailers</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <h2>Welcome to Chitravedika</h2>
+    <p>
+        Chitravedika is a movie website where you can
+        explore popular movies, their details and trailers.
+    </p>
+
+    <button onclick="alert('Welcome to Chitravedika!')">
+        Welcome
+    </button>
+</section>
+
+<!-- MOVIES -->
+<section id="movies">
+    <h2>Popular Movies</h2>
+
+    <div class="movie-container">
+
+        <div class="movie">
+            <img src="images/IMG_0cdf3189-ce5e-43c0-8b3e-21d85a2acd8f.jpg" alt="RRR Movie">
+            <h3>RRR</h3>
+            <p>Year: 2022</p>
+            <p>Genre: Action / Drama</p>
+            <p>A story about two revolutionaries and their friendship.</p>
+        </div>
+
+        <div class="movie">
+            <img src="images/IMG_51b5b1f0-9641-4d37-800d-845b94301b95.jpg" alt="Baahubali Movie">
+            <h3>Baahubali</h3>
+            <p>Year: 2015</p>
+            <p>Genre: Action / Fantasy</p>
+            <p>A prince discovers his true identity and kingdom.</p>
+        </div>
+
+        <div class="movie">
+            <img src="images/IMG_17497d1d-321f-4ac2-bb5d-5d052da4e8ec.jpg" alt="Spider-Man Movie">
+            <h3>Spider-Man</h3>
+            <p>Year: 2002</p>
+            <p>Genre: Action / Adventure</p>
+            <p>A superhero uses his powers to protect people.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- MOVIE TRAILERS -->
+<section id="trailers">
+    <h2>Movie Trailers</h2>
+
+    <h3>RRR Trailer</h3>
+    <iframe width="300" height="200"
+    src="https://www.youtube.com/embed/NgBoMJy386M"
+    title="RRR Trailer" loading="lazy" allowfullscreen>
+    </iframe>
+
+    <h3>Baahubali Trailer</h3>
+    <iframe width="300" height="200"
+    src="https://www.youtube.com/embed/sOEg_YZQsTI"
+    title="Baahubali Trailer" loading="lazy" allowfullscreen>
+    </iframe>
+
+</section>
+
+
+
+<section id="video">
+    <h2>Watch Movie Video</h2>
+
+    <video controls width="600" height="350">
+        <source src="video/Bahubali.mp4" type="video/mp4">
+        Your browser does not support HTML video.
+    </video>
+</section>
+
+
+
+<!-- BACKGROUND MUSIC -->
+<section>
+    <h2>Movie Background Music</h2>
+
+    <h4>Spider-Man</h4>
+    <audio id="spiderman" loop>
+        <source src="audio/spiderman.mp3" type="audio/mpeg">
+    </audio>
+    <button class="musicBtn" data-audio="spiderman">Music On / Off</button>
+
+    <h4>RRR</h4>
+    <audio id="rrr" loop>
+        <source src="audio/rrr.mp3" type="audio/mpeg">
+    </audio>
+    <button class="musicBtn" data-audio="rrr">Music On / Off</button>
+
+    <h4>Baahubali</h4>
+    <audio id="bahubali" loop>
+        <source src="audio/bahubali2_bgm.mp3" type="audio/mpeg">
+    </audio>
+    <button class="musicBtn" data-audio="bahubali">Music On / Off</button>
+</section>
+
+<!-- CSS GRID PRACTICE -->
+<section>
+    <h2>More Movies</h2>
+
+    <div class="card-grid">
+        <div class="card">RRR</div>
+        <div class="card">Baahubali</div>
+        <div class="card">Spider-Man</div>
+    </div>
+</section>
+
+<!-- THREE COLUMN LAYOUT -->
+<section>
+    <h2>Movie Information</h2>
+
+    <div class="three-column">
+        <div>Indian Movies</div>
+        <div>International Movies</div>
+        <div>Popular Movies</div>
+    </div>
+</section>
+
+<!-- DASHBOARD LAYOUT -->
+<section>
+    <h2>Movie Categories</h2>
+
+    <div class="dashboard">
+        <div class="sidebar">
+            <h3>Categories</h3>
+            <p>Action</p>
+            <p>Drama</p>
+            <p>Comedy</p>
+        </div>
+
+        <div class="main-content">
+            <h3>Featured Movies</h3>
+            <p>RRR, Baahubali and Spider-Man.</p>
+        </div>
+
+        <div class="right-panel">
+            <h3>Latest Updates</h3>
+            <p>Explore new movies and trailers.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <p>Email: chitravedika@gmail.com</p>
+
+    <button id="alertBtn">Alert</button>
+    <button id="confirmBtn">Confirm</button>
+    <button id="promptBtn">Shaik Jaseema Thabassum</button>
+
+    <p id="message"></p>
+
+    <i class="fa-solid fa-film"></i>
+    <i class="fa-solid fa-clapperboard"></i>
+</section>
+
+<!-- INTERNAL JAVASCRIPT -->
+<script>
+    function thankYou() {
+        alert("Thank you for visiting Chitravedika!");
+    }
+</script>
+
+<button onclick="thankYou()">Thank You</button>
+
+<footer>
+    <p>© 2026 Chitravedika | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
